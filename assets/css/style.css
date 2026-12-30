@@ -111,7 +111,7 @@ html:not(.js) #pipes { display: none; }
 .now > p:first-child { color: var(--ink-soft); }
 .links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 12px; font-weight: 500; }
 
-.rack { width: 37rem; max-width: calc(100% - var(--bundle)); margin-top: clamp(28px, 5vh, 52px); }
+.rack { width: 49rem; max-width: calc(100% - var(--bundle)); margin-top: clamp(28px, 5vh, 52px); }
 .rack li { display: grid; grid-template-columns: 15rem minmax(0, 1fr); align-items: center; min-height: clamp(38px, 5vh, 46px); }
 .rack a { font: 600 1.1875rem/1.3 var(--display); text-decoration: none; }
 .rack a:hover { text-decoration: underline; text-decoration-color: var(--p); text-decoration-thickness: 2px; }
@@ -206,6 +206,8 @@ footer { margin-top: 90px; font-size: 0.9688rem; color: var(--ink-soft); }
 	.run { margin-bottom: 24px; }
 	.tech { font-size: 1.1875rem; }
 	.intro { grid-template-columns: minmax(0, 1fr); }
+	.rack li { padding-block: 6px; }
+	.rack span { line-height: 1.4; }
 	.story { grid-template-columns: minmax(0, 1fr); }
 	.story img { max-width: 420px; }
 	.contact-rows { grid-template-columns: minmax(0, 1fr); }
